@@ -1,0 +1,26 @@
+[package]
+name = "io-process-std"
+description = "Blocking std host of the io-process requests"
+version = "0.1.0"
+authors = ["Clément DOUIN (soywod) <pimalaya.org@posteo.net>"]
+rust-version = "1.87"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+categories = ["os"]
+keywords = ["pimalaya", "io-free", "process", "host", "std"]
+homepage = "https://pimalaya.org"
+documentation = "https://docs.rs/io-process-std/latest/io_process_std"
+repository = "https://github.com/pimalaya/io-process-std"
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
+
+[dependencies]
+io-free = { version = "0.1", default-features = false }
+io-process = { version = "0.1", default-features = false }
+log = { version = "0.4", default-features = false }
+
+[patch.crates-io]
+io-free = { git = "https://github.com/pimalaya/io-free", branch = "master" }
+io-process = { git = "https://github.com/pimalaya/io-process", branch = "master" }
